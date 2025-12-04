@@ -1,0 +1,12 @@
+C:\Users\Andry\17Proyectos\HospitalManagment\Hospital.Entities\bin\Debug\net6.0\Hospital.Entities.deps.json
+C:\Users\Andry\17Proyectos\HospitalManagment\Hospital.Entities\bin\Debug\net6.0\Hospital.Entities.dll
+C:\Users\Andry\17Proyectos\HospitalManagment\Hospital.Entities\bin\Debug\net6.0\Hospital.Entities.pdb
+C:\Users\Andry\17Proyectos\HospitalManagment\Hospital.Entities\obj\Debug\net6.0\Hospital.Entities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Andry\17Proyectos\HospitalManagment\Hospital.Entities\obj\Debug\net6.0\Hospital.Entities.AssemblyInfoInputs.cache
+C:\Users\Andry\17Proyectos\HospitalManagment\Hospital.Entities\obj\Debug\net6.0\Hospital.Entities.AssemblyInfo.cs
+C:\Users\Andry\17Proyectos\HospitalManagment\Hospital.Entities\obj\Debug\net6.0\Hospital.Entities.csproj.CoreCompileInputs.cache
+C:\Users\Andry\17Proyectos\HospitalManagment\Hospital.Entities\obj\Debug\net6.0\Hospital.Entities.sourcelink.json
+C:\Users\Andry\17Proyectos\HospitalManagment\Hospital.Entities\obj\Debug\net6.0\Hospital.Entities.dll
+C:\Users\Andry\17Proyectos\HospitalManagment\Hospital.Entities\obj\Debug\net6.0\refint\Hospital.Entities.dll
+C:\Users\Andry\17Proyectos\HospitalManagment\Hospital.Entities\obj\Debug\net6.0\Hospital.Entities.pdb
+C:\Users\Andry\17Proyectos\HospitalManagment\Hospital.Entities\obj\Debug\net6.0\ref\Hospital.Entities.dll

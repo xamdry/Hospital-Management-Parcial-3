@@ -1,0 +1,29 @@
+{
+  "ShowEmptyProjects": false,
+  "SelectedGroups": [
+    "C:\\Users\\Andry\\17Proyectos\\HospitalManagment\\HospitalManagment\\Patient.resx",
+    "C:\\Users\\Andry\\17Proyectos\\HospitalManagment\\HospitalManagment\\Doctor.resx",
+    "C:\\Users\\Andry\\17Proyectos\\HospitalManagment\\HospitalManagment\\Pago.resx",
+    "C:\\Users\\Andry\\17Proyectos\\HospitalManagment\\HospitalManagment\\Enfermera.resx",
+    "C:\\Users\\Andry\\17Proyectos\\HospitalManagment\\HospitalManagment\\Deparment.resx",
+    "C:\\Users\\Andry\\17Proyectos\\HospitalManagment\\HospitalManagment\\Properties\\Resources.resx",
+    "C:\\Users\\Andry\\17Proyectos\\HospitalManagment\\HospitalManagment\\Cita.resx",
+    "C:\\Users\\Andry\\17Proyectos\\HospitalManagment\\HospitalManagment\\Form1.resx",
+    "C:\\Users\\Andry\\17Proyectos\\HospitalManagment\\HospitalManagment\\Main.resx"
+  ],
+  "ExpandedProjects": [],
+  "EnableSpellChecker": true,
+  "ColumnOrder": [
+    "name",
+    "type",
+    "neutral-value",
+    "neutral-comment",
+    "file-path",
+    "file-name"
+  ],
+  "VisibleColumnKeys": [
+    "name",
+    "neutral-comment",
+    "neutral-value"
+  ]
+}

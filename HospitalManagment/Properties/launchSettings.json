@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "HospitalManagement": {
+      "commandName": "Project",
+      "commandLineArgs": "",
+      "workingDirectory": "$(ProjectDir)"
+    }
+  }
+}
